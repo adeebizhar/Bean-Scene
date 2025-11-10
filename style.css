@@ -1,0 +1,123 @@
+*{
+  
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+
+
+}
+
+
+.momo-signature-regular {
+  font-family: "Momo Signature", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.buttonCol{
+
+  background-color: rgb(243,191,106);
+}
+
+.newad{
+   background-image: url(./images/coffee_image.png);
+}
+
+
+
+.backImage{
+  background-image: url(./images/coffee_image.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+  
+}
+
+
+.dancing-script {
+  font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: ;
+  font-style: normal;
+  font-size: 150px;
+}
+
+.heroParaPd{
+  padding-top: 150px;
+}
+
+
+.marginTop_2nd_sec{
+  margin-top: 4.7rem;
+}
+
+/* .backImg_2nd_sec{
+  background-image: url(./images/coffee_blast.png);
+  background-size: contain;
+  background-position:left center;
+  background-repeat: no-repeat;
+  
+} */
+
+.col_3RD{
+  
+  color: #603809;
+}
+
+.sec_4-A{
+  background-color: #fbeed8;
+}
+
+.sec_4-All{
+  background-color:#fef9f1;
+}
+
+.sec_5{
+
+    background-image: url(./images/Group\ 46.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  
+}
+
+.myImgEdit{
+  width: 100px;
+  margin-top: -45px;
+}
+
+.sec_5-Atex{
+  color: rgb(112,112,112);
+}
+
+.sec_7{
+background-image: url(./images/Group\ 46.png);
+background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 300px;
+}
+
+.input_sec7{
+  height: 50px;
+  width: 28rem;
+  border: none;
+}
+
+.button_sec7{
+  margin-left: -4px;
+  background-color: rgb(243,191,106);
+  height: 51px;
+}
+
+.footer{
+background:linear-gradient(to bottom, rgb(70,41,8) , rgb(106,62,12) ) ;
+margin-top: -20px;
+
+/* background-image: url(.);
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center; */
+} 
